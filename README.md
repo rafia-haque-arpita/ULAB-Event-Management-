@@ -1,6 +1,6 @@
 # ULAB Pulse – Campus Events & Smart Ticketing Portal
 
-**ULAB Pulse** is a full-stack web application developed for the **CSE 3120 (Web Programming)** course at the **University of Liberal Arts Bangladesh (ULAB)**. It centralizes campus event discovery, automated class timetable clash detection, QR-based venue entry, smart waitlists, and teammate matchmaking for students and club organizers at the ULAB Permanent Campus.
+**ULAB Pulse** is a full-stack web application developed for  the **University of Liberal Arts Bangladesh (ULAB)**. It centralizes campus event discovery, automated class timetable clash detection, QR-based venue entry, smart waitlists, and teammate matchmaking for students and club organizers at the ULAB Permanent Campus.
 
 ---
 
